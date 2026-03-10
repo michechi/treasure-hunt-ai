@@ -249,3 +249,4 @@ MIT
 - **[Meta AI](https://ai.meta.com/)** — Llama 3.3 and Llama 3.2 Vision models
 - **[Groq](https://groq.com/)** — Fast, free inference API
 - **[Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API)** — Browser-native speech capabilities
+# treasure-hunt-ai
